@@ -1,0 +1,5 @@
+# дамп трафика в репозиторий не входит, ссылка в README
+data/*.pcap
+data/*.pcapng
+.ipynb_checkpoints/
+__pycache__/
